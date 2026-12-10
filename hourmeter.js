@@ -1,7 +1,7 @@
 // Ambil data JSON
 async function refreshStatus() {
   const res = await fetch(
-    "https://subscription-karma-irc-lenses.trycloudflare.com/api/status",
+    "https://particle-remedy-interventions-beverages.trycloudflare.com/api/status",
     // "/api/status",
   );
   // const res = await fetch("/api/status");
